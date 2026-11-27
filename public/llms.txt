@@ -24,6 +24,7 @@ React, Next.js, TypeScript, HTML, CSS, animaciones web.
 ## Proyectos realizados
 
 - [Kromos Laboratorio](https://www.kromoslab.com.ar): rediseño del sitio institucional de un laboratorio de citogenética.
+- [Máxima srl](https://www.maximasrl.com.ar): sitio institucional para una metalúrgica que fabrica maquinaria industrial.
 - [Âme Pilates](https://www.amepilates.com.ar): sitio institucional para un estudio de pilates y body ballet.
 - [Relocation by Lambo](https://www.relocationbylambo.com.ar): sitio institucional para un servicio de relocation.
 - [Umarket](https://umarket.com.py/es): marketplace online en Paraguay (participación en el equipo de itti).
